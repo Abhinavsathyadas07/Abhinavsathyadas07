@@ -1,57 +1,134 @@
-# Abhinav Thundiyil Sathyadas
+<div align="center">
 
-**Junior Data Analyst and Software Engineer** · Warsaw, Poland · Authorised to work in Poland (EU)
+# Hey, I'm Abhinav 👋
+### Data Analyst · Software Engineer · Curious Builder
 
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+data+into+clear+decisions;Building+useful+tools+with+Python+%26+C%2B%2B;Exploring+software%2C+data+%26+security)](https://git.io/typing-svg)
+
+Warsaw, Poland · Authorised to work in Poland (EU)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://abhinav-sathyadas.vercel.app) [![Interactive demos](https://img.shields.io/badge/Interactive_Demos-Try_them-238636?style=for-the-badge&logo=github&logoColor=white)](https://abhinav-sathyadas.vercel.app/lab) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinavsathyadas) [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asathya2404@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=Abhinavsathyadas07&style=flat&color=58A6FF&label=PROFILE+VIEWS)
+
+</div>
+
+---
+
+## 🧭 Explore
+[Projects](#-projects-you-can-try) · [In progress](#-in-progress) · [GitHub activity](#-github-at-a-glance) · [Experience](#-experience) · [Skills](#-skills)
+
+## 👋 About me
 I turn raw data into dashboards and build my own tools in Python and C++. I have an MEng in Computer Science and I'm open to data, software and cybersecurity roles in Poland.
 
-**[Portfolio](https://abhinav-sathyadas.vercel.app)** · **[Demo Lab](https://abhinav-sathyadas.vercel.app/lab)** · **[CV (PDF)](https://abhinav-sathyadas.vercel.app/resume/Abhinav-Thundiyil-Sathyadas-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/abhinavsathyadas)** · **[Email](mailto:asathya2404@gmail.com)**
+## 🚀 Projects you can try
+Each demo runs in your browser and explains whether it is a re-implementation, a recorded run, or an official embed.
 
-## Projects you can try
+<details open>
+<summary><strong>🛩️ Avionics System Simulator</strong> · C++17, CMake, Python</summary>
 
-Each demo runs in your browser and says how it works: a re-implementation of the original code, a recorded run of it, or an official embed.
+Flight-control simulator with an eight-phase state machine, filtered sensor simulation, fault handling and CSV telemetry, plus a Python visualiser.
 
-| Project | What it is | Built with | Links |
-|---|---|---|---|
-| **Avionics System Simulator** | Flight-control simulator with an eight-phase state machine, filtered sensor simulation, fault handling and CSV telemetry, plus a Python visualiser | C++17, CMake, CTest, Python | [Demo](https://abhinav-sathyadas.vercel.app/lab/avionics-fsm) · [Case study](https://abhinav-sathyadas.vercel.app/projects/avionics-system-simulator) · [Code](https://github.com/Abhinavsathyadas07/avionics-system-simulator) |
-| **Password Security Analyser** | Streamlit and command-line tool that scores password strength with entropy and pattern checks, compares hashing algorithms including bcrypt, and flags common passwords | Python, Streamlit, bcrypt, zxcvbn | [Demo](https://abhinav-sathyadas.vercel.app/lab/password-strength) · [Case study](https://abhinav-sathyadas.vercel.app/projects/password-security-analyser) · [Code](https://github.com/Abhinavsathyadas07/cybersecurity-password-analyzer) |
-| **Aircraft Defect Diagnosis** | Python pipeline that simulates aircraft sensor data, flags defects with threshold rules, grades fault severity with a decision tree, and shows results in Streamlit | Python, pandas, scikit-learn, Streamlit | [Demo](https://abhinav-sathyadas.vercel.app/lab/aircraft-sensors) · [Case study](https://abhinav-sathyadas.vercel.app/projects/aircraft-defect-diagnosis) · [Code](https://github.com/Abhinavsathyadas07/aircraft-defect-diagnosis) |
-| **DNA Storage Simulator** (MEng thesis project) | Toolkit that compresses data with Huffman coding, protects it with Hamming(7,4), writes it as DNA bases, simulates substitution errors and corrects them | Python, Flask, Jupyter, unittest | [Demo](https://abhinav-sathyadas.vercel.app/lab/dna-pipeline) · [Case study](https://abhinav-sathyadas.vercel.app/projects/dna-storage-simulator) · [Code](https://github.com/Abhinavsathyadas07/dna_storage_simulator) |
-| **Netflix Content Strategy Analysis** | Tableau Public dashboard with three views: content mix by year added, genre trends and top countries | Tableau | [Demo](https://abhinav-sathyadas.vercel.app/lab/netflix-dashboard) · [Case study](https://abhinav-sathyadas.vercel.app/projects/netflix-content-strategy) · [Tableau Public](https://public.tableau.com/app/profile/abhinav.sathyadas/viz/NetflixContentStrategyAnalysis_17805762398330/Dashboard1) |
+**[▶ Launch demo](https://abhinav-sathyadas.vercel.app/lab/avionics-fsm)** · [Case study](https://abhinav-sathyadas.vercel.app/projects/avionics-system-simulator) · [Code](https://github.com/Abhinavsathyadas07/avionics-system-simulator)
+</details>
 
-## In progress
+<details>
+<summary><strong>🔐 Password Security Analyser</strong> · Python, Streamlit, bcrypt, zxcvbn</summary>
 
-| Project | What it is | Built with | Links |
-|---|---|---|---|
-| **AURA** | Local audio companion app with a real-time C++20 DSP engine (up to 10 EQ bands), a Flutter interface and a Swift playback core for macOS and iOS | C++20, Flutter, Dart, Swift, SQLite | [Case study](https://abhinav-sathyadas.vercel.app/projects/aura) · [Code](https://github.com/Abhinavsathyadas07/AURA) |
-| **Aplythra AI** | Backend foundation for a private AI career assistant, with PostgreSQL row-level security, Alembic migrations and a GitHub Actions test pipeline | Python, FastAPI, PostgreSQL, SQLAlchemy, pytest | [Case study](https://abhinav-sathyadas.vercel.app/projects/aplythra-ai) · [Code](https://github.com/Abhinavsathyadas07/aplythra-ai) |
+Scores password strength with entropy and pattern checks, compares hashing algorithms, and flags common passwords.
 
-## Experience
+**[▶ Launch demo](https://abhinav-sathyadas.vercel.app/lab/password-strength)** · [Case study](https://abhinav-sathyadas.vercel.app/projects/password-security-analyser) · [Code](https://github.com/Abhinavsathyadas07/cybersecurity-password-analyzer)
+</details>
+
+<details>
+<summary><strong>✈️ Aircraft Defect Diagnosis</strong> · Python, pandas, scikit-learn, Streamlit</summary>
+
+Simulates aircraft sensor data, flags defects with threshold rules, grades fault severity with a decision tree, and displays results in Streamlit.
+
+**[▶ Launch demo](https://abhinav-sathyadas.vercel.app/lab/aircraft-sensors)** · [Case study](https://abhinav-sathyadas.vercel.app/projects/aircraft-defect-diagnosis) · [Code](https://github.com/Abhinavsathyadas07/aircraft-defect-diagnosis)
+</details>
+
+<details>
+<summary><strong>🧬 DNA Storage Simulator</strong> · Python, Flask, Jupyter</summary>
+
+MEng thesis project: compresses data with Huffman coding, protects it with Hamming(7,4), writes it as DNA bases, simulates substitution errors and corrects them.
+
+**[▶ Launch demo](https://abhinav-sathyadas.vercel.app/lab/dna-pipeline)** · [Case study](https://abhinav-sathyadas.vercel.app/projects/dna-storage-simulator) · [Code](https://github.com/Abhinavsathyadas07/dna_storage_simulator)
+</details>
+
+<details>
+<summary><strong>📊 Netflix Content Strategy Analysis</strong> · Tableau</summary>
+
+Interactive dashboard covering content mix by year added, genre trends and top countries.
+
+**[▶ Open dashboard](https://public.tableau.com/app/profile/abhinav.sathyadas/viz/NetflixContentStrategyAnalysis_17805762398330/Dashboard1)** · [Case study](https://abhinav-sathyadas.vercel.app/projects/netflix-content-strategy)
+</details>
+
+## 🔨 In progress
+<details>
+<summary><strong>🎧 AURA</strong> · C++20, Flutter, Dart, Swift, SQLite</summary>
+
+Local audio companion with a real-time C++ DSP engine (up to 10 EQ bands), Flutter interface and Swift playback core for macOS and iOS.
+
+[Case study](https://abhinav-sathyadas.vercel.app/projects/aura) · [Code](https://github.com/Abhinavsathyadas07/AURA)
+</details>
+
+<details>
+<summary><strong>✨ Aplythra AI</strong> · Python, FastAPI, PostgreSQL</summary>
+
+Backend foundation for a private AI career assistant, with PostgreSQL row-level security, Alembic migrations and a GitHub Actions test pipeline.
+
+[Case study](https://abhinav-sathyadas.vercel.app/projects/aplythra-ai) · [Code](https://github.com/Abhinavsathyadas07/aplythra-ai)
+</details>
+
+## 📈 GitHub at a glance
+<div align="center">
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Abhinavsathyadas07&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/Abhinavsathyadas07) [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinavsathyadas07&layout=compact&hide_border=true&theme=transparent)](https://github.com/Abhinavsathyadas07?tab=repositories)
+
+[![Contribution streak](https://streak-stats.demolab.com?user=Abhinavsathyadas07&hide_border=true&theme=transparent)](https://git.io/streak-stats)
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Abhinavsathyadas07&theme=github-compact&hide_border=true)](https://github.com/Abhinavsathyadas07?tab=repositories)
+
+</div>
+
+<details>
+<summary><strong>💼 Experience</strong></summary>
 
 **Data Analyst Intern, ONEDIGI Sp. z o.o.**, Warsaw · Jan 2024 – Jul 2024  
 720-hour credited internship (Vistula University programme), graded 4.5 on the 2.0–5.0 scale.
 
-- Ran exploratory data analysis and wrote up the findings as structured reports for stakeholders.
-- Wrote data-processing scripts and web components in HTML, CSS, JavaScript and Java, and contributed to responsive UI improvements.
-- Ran vulnerability assessments on websites, implemented security fixes, and handled ongoing maintenance and troubleshooting.
+- Ran exploratory data analysis and prepared structured reports for stakeholders.
+- Wrote data-processing scripts and web components; contributed to responsive UI improvements.
+- Ran website vulnerability assessments, implemented fixes, and handled maintenance and troubleshooting.
 
-**Software and data projects (independent)** · Feb 2025 – present  
-The projects above, with source code on GitHub.
+**Forage job simulations** · Deloitte, British Airways, Goldman Sachs, JPMorgan Chase, Mastercard and Verizon (2024–2025).
+</details>
 
-**Forage job simulations** · 2024 – 2025  
-Deloitte (data analytics), British Airways, Goldman Sachs (software engineering), JPMorgan Chase (advanced software engineering), Mastercard (security awareness), Verizon (cloud platform).
+<details>
+<summary><strong>🎓 Education</strong></summary>
 
-## Education
+- **MEng, Computer Science**, Vistula University · Mar 2023 – Oct 2024 · study average 4.31 / 5.0
+- **BCA**, Mahatma Gandhi University, Kottayam · Jun 2018 – Apr 2021
+</details>
 
-- **Master of Engineering (MEng), Computer Science**, Vistula University · Mar 2023 – Oct 2024 · study average 4.31 / 5.0
-- **Bachelor of Computer Applications (BCA)**, Mahatma Gandhi University, Kottayam · Jun 2018 – Apr 2021
+<details>
+<summary><strong>🧰 Skills</strong></summary>
 
-## Skills
+- **Languages:** Python, C++, Java, Dart/Flutter, Swift
+- **Data:** SQL, Tableau, Power BI, pandas, scikit-learn, Streamlit, PostgreSQL, exploratory data analysis
+- **Web & APIs:** JavaScript, HTML/CSS, FastAPI
+- **Security & systems:** vulnerability assessment, bcrypt/SHA-2, error-correcting codes, real-time audio DSP
+- **Tools:** CMake, Git, GitHub Actions
+- **Spoken:** English (C1), Polish (elementary), Malayalam (native)
+</details>
 
-- **Languages:** Python, C++, Java, Dart and Flutter, Swift
-- **Data and analytics:** SQL, Tableau, Power BI, pandas, scikit-learn, Streamlit, exploratory data analysis, PostgreSQL
-- **Web and APIs:** JavaScript, HTML and CSS, FastAPI
-- **Security:** website vulnerability assessment, password hashing (bcrypt, SHA-2)
-- **Systems and algorithms:** error-correcting codes, real-time audio DSP
-- **Tooling:** CMake, Git, GitHub Actions
+---
+<div align="center">
 
-**Spoken languages:** English (C1, full professional), Polish (elementary, learning), Malayalam (native)
+### Have an interesting project or role in Poland?
+[Portfolio](https://abhinav-sathyadas.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abhinavsathyadas) · [Email me](mailto:asathya2404@gmail.com)
+
+<sub>Thanks for stopping by — explore a demo, inspect the code, or say hello.</sub>
+
+</div>
